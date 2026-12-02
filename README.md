@@ -22,6 +22,12 @@ A collection of skills for search and information retrieval tasks.
 - **Description:** Create, improve, and evaluate skills through iterative testing and benchmarking
 - **Location:** `./skill-creator/`
 
+### preresearch-report
+
+- **Source:** Locally maintained `preresearch-report` skill
+- **Description:** Writes and revises beginner-friendly literature research reports in Markdown, comparing methods and explaining their evidence, examples, and limitations
+- **Location:** `./preresearch-report/`
+
 ## Attribution
 
 Skills in this collection may originate from various sources. Each skill directory contains its own README with proper attribution to the original authors.
