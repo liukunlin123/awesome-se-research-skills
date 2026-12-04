@@ -28,6 +28,12 @@ A collection of skills for search and information retrieval tasks.
 - **Description:** Writes and revises beginner-friendly literature research reports in Markdown, comparing methods and explaining their evidence, examples, and limitations
 - **Location:** `./preresearch-report/`
 
+### impl-plan-style
+
+- **Source** Locally maintained `impl-plan-style` skill
+- **Description** Clarifies software implementation requirements and builds the agreed design around core data structures and functions, following the host project's conventions
+- **Location** `./impl-plan-style/`
+
 ## Attribution
 
 Skills in this collection may originate from various sources. Each skill directory contains its own README with proper attribution to the original authors.
