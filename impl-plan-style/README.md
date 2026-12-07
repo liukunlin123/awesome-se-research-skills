@@ -1,6 +1,6 @@
 # impl-plan-style
 
-A skill that checks implementation requirements with the user before presenting the core code, module design, and verification steps in Chinese.
+A skill that reviews implementation requirements, compares alternatives with the user, and presents the agreed core code, module design, and verification steps in Chinese.
 
 ## Source
 

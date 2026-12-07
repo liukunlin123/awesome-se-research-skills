@@ -31,7 +31,7 @@ A collection of skills for search and information retrieval tasks.
 ### impl-plan-style
 
 - **Source** Locally maintained `impl-plan-style` skill
-- **Description** Clarifies software implementation requirements and builds the agreed design around core data structures and functions, following the host project's conventions
+- **Description** Reviews implementation paths, compares better alternatives and trade-offs with the user, and develops the agreed design around core code
 - **Location** `./impl-plan-style/`
 
 ### impl-report-style
@@ -39,6 +39,12 @@ A collection of skills for search and information retrieval tasks.
 - **Source** Locally maintained `impl-report-style` skill
 - **Description** Explains existing code and writes Chinese implementation reports with source excerpts, call flows, and file and line references
 - **Location** `./impl-report-style/`
+
+### performance-debugging
+
+- **Source** Locally maintained `performance-debugging` skill
+- **Description** Diagnoses performance bottlenecks with source-level call chains, profiling evidence, and controlled benchmarks, then proposes targeted fixes
+- **Location** `./performance-debugging/`
 
 ## Attribution
 
